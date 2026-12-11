@@ -10,3 +10,7 @@ To do before launch:
 - Build pages: /divinespark, /care, /speaking, /retreats, /gatherings, /about, /contact
 - Confirm pageant title and year, Rizal Day date
 - Upscale hero video and banner images
+
+## Updating the calendar
+Events live in gatherings/index.html, one block per event (class "ev"), grouped by month.
+Each event's classes set its filter tabs: c-book, c-youth, c-pentathlon, c-botanical, c-clinical, c-sacred.
