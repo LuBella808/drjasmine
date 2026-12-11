@@ -290,6 +290,7 @@ input::placeholder{color:#7A7F77}
 <script>
 document.getElementById('mnav').addEventListener('click',function(e){if(e.target.closest('a'))document.getElementById('navt').checked=false;});
 var cf=document.getElementById('contact-form');if(cf)cf.addEventListener('submit',function(e){e.preventDefault();this.hidden=true;document.getElementById('contact-thanks').hidden=false;});(function(){var q=new URLSearchParams(location.search).get('topic');var s=document.getElementById('cf-topic');if(q==='rsvp'&&s)s.value='A gathering RSVP';})();document.querySelectorAll('a[data-topic]').forEach(function(a){a.addEventListener('click',function(){var s=document.getElementById('cf-topic');if(s)s.value=a.getAttribute('data-topic');});});
+(function(){var p=document.querySelector('.pills'),h=document.querySelector('.pillhint');if(!p||!h)return;function u(){h.classList.toggle('done',p.scrollLeft+p.clientWidth>=p.scrollWidth-8);}p.addEventListener('scroll',u,{passive:true});u();})();
 var wf=document.getElementById('waitlist-form');if(wf)wf.addEventListener('submit',function(e){e.preventDefault();this.hidden=true;document.getElementById('thanks').hidden=false;});
 </script>
 </body>
