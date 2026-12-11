@@ -31,7 +31,7 @@ input::placeholder{color:#7A7F77}
 .burger{display:none}#navt{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}#navt:focus-visible~header .burger{outline:1px solid #C5A059;outline-offset:6px}
 @media (max-width:900px){.nav,.hdr-cta{display:none!important}.burger{display:flex!important}}
 .mnav{position:fixed;inset:0;z-index:60;overflow-y:auto;opacity:0;visibility:hidden;transition:opacity .6s ease,visibility .6s ease}#navt:checked~.mnav{opacity:1;visibility:visible}
-.mnav .ml{opacity:0;transform:translateY(16px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1),color .4s ease}#navt:checked~.mnav .ml{opacity:1;transform:none}.mnav .ml:hover{color:#E6CF9E!important}
+.mnav .ml{opacity:0;transform:translateY(16px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1),color .4s ease}#navt:checked~.mnav .ml{opacity:1;transform:none}.mnav .ml:hover{color:#8A6D3B!important}
 </style>
 
 </head>
@@ -42,29 +42,30 @@ input::placeholder{color:#7A7F77}
 <a href="#book" style="display: block; background: #2C352D; color: #EDE4D3; text-align: center; padding: 11px 20px; font-size: 11px; letter-spacing: 0.28em">DIVINE SPARK · THE NEW BOOK · APRIL 6, 2027 · <span style="color: #D9BC80">JOIN THE WAITLIST</span></a>
 
 <input type="checkbox" id="navt" aria-label="Open menu">
-<div class="mnav" id="mnav" style="background: #2C352D">
-<div style="position: absolute; inset: 0; background-image: radial-gradient(ellipse at 50% 40%, rgba(197,160,89,0.10) 0%, rgba(20,23,19,0) 60%); pointer-events: none"></div>
-<div style="position: relative; min-height: 100%; display: flex; flex-direction: column; padding: 26px 7% 40px">
-<div style="display: flex; align-items: center; justify-content: space-between">
-<a href="#top" class="ml" style="font-family: 'Gilda Display', serif; font-size: 24px; letter-spacing: 0.18em; color: #FAF8F5">DR. JASMINE</a>
-<label for="navt" aria-label="Close menu" style="display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; cursor: pointer; color: #FAF8F5"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1"><path d="M2 2l18 18M20 2L2 20"></path></svg></label>
+<div class="mnav" id="mnav" style="background: #F2ECE3">
+<div style="position: relative; height: 290px; display: flex; overflow: hidden; border-bottom: 1px solid #C9A98E">
+<img src="/assets/img/sunset-portrait.jpg" alt="" style="width: 50%; height: 100%; object-fit: cover; object-position: 58% 30%">
+<img src="/assets/img/hands-sampaguita.jpg" alt="" style="width: 50%; height: 100%; object-fit: cover; object-position: 50% 50%">
+<div style="position: absolute; inset: 0; background: rgba(28,32,27,0.28)"></div>
+<label for="navt" aria-label="Close menu" style="position: absolute; top: 12px; left: 50%; margin-left: -24px; display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; cursor: pointer; color: #FAF8F5"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1"><path d="M2 2l18 18M20 2L2 20"></path></svg></label>
+<p style="position: absolute; top: 72px; left: 8%; margin: 0; font-family: 'Gilda Display', serif; font-size: 17px; letter-spacing: 0.12em; color: #FAF8F5">EST</p>
+<p style="position: absolute; top: 72px; right: 8%; margin: 0; font-family: 'Gilda Display', serif; font-size: 17px; letter-spacing: 0.12em; color: #FAF8F5">2002</p>
+<a href="#top" style="position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-50%); text-align: center; font-family: 'Gilda Display', serif; font-size: 38px; letter-spacing: 0.16em; color: #FAF8F5">DR. JASMINE</a>
+<p style="position: absolute; bottom: 30px; left: 8%; margin: 0; font-family: 'Gilda Display', serif; font-size: 17px; letter-spacing: 0.12em; color: #FAF8F5">MAUI</p>
+<p style="position: absolute; bottom: 30px; right: 8%; margin: 0; font-family: 'Gilda Display', serif; font-size: 17px; letter-spacing: 0.12em; color: #FAF8F5">HAWAIʻI</p>
 </div>
-<p class="ml" style="margin: 56px 0 18px; font-size: 11px; letter-spacing: 0.4em; color: #D9BC80; transition-delay: 0.08s">BRINGING WELLNESS HOME</p>
 <nav aria-label="Mobile">
-<a href="#top" class="ml" style="display: block; padding: 10px 0; font-family: 'Gilda Display', serif; font-weight: 300; font-size: 40px; line-height: 1.15; color: #E6CF9E; transition-delay: 0.12s">Home</a>
-<a href="/divinespark/" class="ml" style="display: block; padding: 10px 0; font-family: 'Gilda Display', serif; font-weight: 300; font-size: 40px; line-height: 1.15; color: #FAF8F5; transition-delay: 0.19s">The Book</a>
-<a href="#care" class="ml" style="display: block; padding: 10px 0; font-family: 'Gilda Display', serif; font-weight: 300; font-size: 40px; line-height: 1.15; color: #FAF8F5; transition-delay: 0.26s">Care</a>
-<a href="#speaking" class="ml" style="display: block; padding: 10px 0; font-family: 'Gilda Display', serif; font-weight: 300; font-size: 40px; line-height: 1.15; color: #FAF8F5; transition-delay: 0.33s">Speaking</a>
-<a href="#retreats" class="ml" style="display: block; padding: 10px 0; font-family: 'Gilda Display', serif; font-weight: 300; font-size: 40px; line-height: 1.15; color: #FAF8F5; transition-delay: 0.40s">Retreats</a>
-<a href="/gatherings/" class="ml" style="display: block; padding: 10px 0; font-family: 'Gilda Display', serif; font-weight: 300; font-size: 40px; line-height: 1.15; color: #FAF8F5; transition-delay: 0.47s">Gatherings</a>
-<a href="#welcome" class="ml" style="display: block; padding: 10px 0; font-family: 'Gilda Display', serif; font-weight: 300; font-size: 40px; line-height: 1.15; color: #FAF8F5; transition-delay: 0.54s">About</a>
+<a href="#top" class="ml" style="display: block; padding: 17px 20px; border-bottom: 1px solid #DCC3AE; text-align: center; font-family: 'Gilda Display', serif; font-size: 26px; letter-spacing: 0.06em; color: #8A6D3B; transition-delay: 0.10s">HOME</a>
+<a href="/divinespark/" class="ml" style="display: block; padding: 17px 20px; border-bottom: 1px solid #DCC3AE; text-align: center; font-family: 'Gilda Display', serif; font-size: 26px; letter-spacing: 0.06em; color: #2C352D; transition-delay: 0.15s">THE BOOK</a>
+<a href="#care" class="ml" style="display: block; padding: 17px 20px; border-bottom: 1px solid #DCC3AE; text-align: center; font-family: 'Gilda Display', serif; font-size: 26px; letter-spacing: 0.06em; color: #2C352D; transition-delay: 0.20s">CARE</a>
+<a href="#speaking" class="ml" style="display: block; padding: 17px 20px; border-bottom: 1px solid #DCC3AE; text-align: center; font-family: 'Gilda Display', serif; font-size: 26px; letter-spacing: 0.06em; color: #2C352D; transition-delay: 0.25s">SPEAKING</a>
+<a href="#retreats" class="ml" style="display: block; padding: 17px 20px; border-bottom: 1px solid #DCC3AE; text-align: center; font-family: 'Gilda Display', serif; font-size: 26px; letter-spacing: 0.06em; color: #2C352D; transition-delay: 0.30s">RETREATS</a>
+<a href="/gatherings/" class="ml" style="display: block; padding: 17px 20px; border-bottom: 1px solid #DCC3AE; text-align: center; font-family: 'Gilda Display', serif; font-size: 26px; letter-spacing: 0.06em; color: #2C352D; transition-delay: 0.35s">GATHERINGS</a>
+<a href="#welcome" class="ml" style="display: block; padding: 17px 20px; border-bottom: 1px solid #DCC3AE; text-align: center; font-family: 'Gilda Display', serif; font-size: 26px; letter-spacing: 0.06em; color: #2C352D; transition-delay: 0.40s">ABOUT</a>
+<a href="https://wellmadefoundation.org" class="ml" style="display: block; padding: 17px 20px; border-bottom: 1px solid #DCC3AE; text-align: center; font-family: 'Gilda Display', serif; font-size: 26px; letter-spacing: 0.06em; color: #2C352D; transition-delay: 0.45s">FOUNDATION</a>
+<a href="https://purewellnesslove.com" class="ml" style="display: block; padding: 17px 20px; border-bottom: 1px solid #DCC3AE; text-align: center; font-family: 'Gilda Display', serif; font-size: 26px; letter-spacing: 0.06em; color: #2C352D; transition-delay: 0.50s">SHOP</a>
 </nav>
-<div class="ml" style="display: flex; flex-wrap: wrap; gap: 14px 28px; margin: 34px 0 40px; padding-top: 26px; border-top: 1px solid rgba(233,225,210,0.22); font-size: 12px; letter-spacing: 0.24em; transition-delay: 0.61s">
-<a href="https://wellmadefoundation.org" style="color: #E9E1D2">THE WELL MADE FOUNDATION</a><a href="https://purewellnesslove.com" style="color: #E9E1D2">SHOP PURE WELLNESS LOVE</a>
-</div>
-<a href="#inquire" class="ml btn" style="align-self: flex-start; border: 1px solid rgba(250,248,245,0.8); color: #FAF8F5; padding: 16px 32px; font-size: 11px; letter-spacing: 0.28em; transition-delay: 0.69s">INQUIRE</a>
-<p class="ml" style="margin: auto 0 0; padding-top: 48px; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 19px; color: #D9BC80; transition-delay: 0.77s">Based in Maui · Gathering worldwide</p>
-</div>
+<label for="navt" class="ml" style="display: block; padding: 22px 20px; text-align: center; background: #2C352D; color: #FAF8F5; font-size: 12px; letter-spacing: 0.32em; cursor: pointer; transition-delay: 0.55s">CLOSE MENU</label>
 </div>
 
 <header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 32px; padding: 26px 5%; border-bottom: 1px solid #E6DDCF">
