@@ -80,7 +80,7 @@ input::placeholder{color:#7A7F77}
 
 <section id="top" style="position: relative; height: 780px; display: flex; align-items: center; justify-content: center; text-align: center; overflow: hidden; background: #2C352D">
 <video class="kb" src="/assets/video/hero.mp4" poster="/assets/img/hero-collage-poster.jpg" autoplay muted loop playsinline style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></video>
-<div style="position: absolute; inset: 0; background: radial-gradient(ellipse at center, rgba(28,32,27,0.12) 0%, rgba(28,32,27,0.38) 55%, rgba(20,23,19,0.78) 100%)"></div>
+<div style="position: absolute; inset: 0; background: radial-gradient(ellipse at center, rgba(28,32,27,0.24) 0%, rgba(28,32,27,0.46) 55%, rgba(20,23,19,0.82) 100%)"></div>
 <div style="position: relative; color: #FAF8F5; padding: 0 24px; max-width: 900px">
 <p class="fi" style="margin: 0 0 26px; font-size: 12px; letter-spacing: 0.4em">AUTHOR · HEALER · SPEAKER · MAUI</p>
 <h1 class="fi d1" style="margin: 0; font-family: 'Gilda Display', serif; font-weight: 300; font-size: clamp(52px, 8vw, 104px); line-height: 1; letter-spacing: 0.01em">Bringing Wellness Home</h1>
@@ -290,7 +290,7 @@ input::placeholder{color:#7A7F77}
 <script>
 document.getElementById('mnav').addEventListener('click',function(e){if(e.target.closest('a'))document.getElementById('navt').checked=false;});
 var cf=document.getElementById('contact-form');if(cf)cf.addEventListener('submit',function(e){e.preventDefault();this.hidden=true;document.getElementById('contact-thanks').hidden=false;});(function(){var q=new URLSearchParams(location.search).get('topic');var s=document.getElementById('cf-topic');if(q==='rsvp'&&s)s.value='A gathering RSVP';})();document.querySelectorAll('a[data-topic]').forEach(function(a){a.addEventListener('click',function(){var s=document.getElementById('cf-topic');if(s)s.value=a.getAttribute('data-topic');});});
-(function(){var p=document.querySelector('.pills'),h=document.querySelector('.pillhint');if(!p||!h)return;function u(){h.classList.toggle('done',p.scrollLeft+p.clientWidth>=p.scrollWidth-8);}p.addEventListener('scroll',u,{passive:true});u();})();
+(function(){var p=document.querySelector('.pills'),h=document.querySelector('.pillwrap');if(!p||!h)return;function u(){h.classList.toggle('done',p.scrollLeft+p.clientWidth>=p.scrollWidth-8);}p.addEventListener('scroll',u,{passive:true});u();})();
 var wf=document.getElementById('waitlist-form');if(wf)wf.addEventListener('submit',function(e){e.preventDefault();this.hidden=true;document.getElementById('thanks').hidden=false;});
 </script>
 </body>
